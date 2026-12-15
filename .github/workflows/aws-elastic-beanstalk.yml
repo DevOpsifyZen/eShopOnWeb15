@@ -22,7 +22,7 @@ concurrency:
 
 env:
   AWS_REGION: ap-southeast-2
-  EB_APPLICATION_NAME: App5
+  EB_APPLICATION_NAME: App15
   EB_ENVIRONMENT_NAME: App15-env
   # The projects target net8.0 (Directory.Packages.props). The EB environment runs
   # ".NET 11 on AL2023", so the app is published self-contained: the bundle carries
